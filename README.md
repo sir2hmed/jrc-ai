@@ -7,7 +7,9 @@
 
 ## Overview
 
-This repository documents my cooperative training journey in Artificial Intelligence at the SDAIA–KFUPM Joint Research Center for Artificial Intelligence (JRC-AI). It serves as a structured portfolio for the notebooks, code, experiments, reports, and projects completed throughout the program.
+This repository documents my cooperative training journey in Artificial Intelligence at the SDAIA–KFUPM Joint Research Center for Artificial Intelligence (JRC-AI). It serves as a structured portfolio for the notebooks, code, experiments, reports, and capstone projects completed throughout the program.
+
+---
 
 ## Training Objectives
 
@@ -17,14 +19,18 @@ This repository documents my cooperative training journey in Artificial Intellig
 - Evaluate models rigorously while preventing overfitting and data leakage.
 - Maintain reproducible experiments and clear technical documentation using Git and GitHub.
 
+---
+
 ## Repository Progress
 
 | Phase | Focus Area | Status |
 |---|---|---|
 | [Phase 1](./phase%201) | Research, Python & Data Science Foundations | ✅ Completed |
 | [Phase 2](./Phase%202) | Data Preparation, Classical ML & Model Evaluation | ✅ Completed |
-| [Phase 3](./Phase%203) | Deep Learning with PyTorch | ✅ Uploaded |
-| [Phase 4](./Phase%204) | Advanced AI & Final Projects | ✅ Uploaded |
+| [Phase 3](./Phase%203) | Deep Learning with PyTorch | ✅ Completed |
+| [Phase 4](./Phase%204) | Advanced AI & Capstone Project (Tetouan Power Forecasting) | ✅ Completed |
+
+---
 
 ## Training Phases
 
@@ -41,32 +47,28 @@ Covered the end-to-end classical ML pipeline (`Data → Preprocessing → Explor
 - **Task 3 — Model Evaluation:** Train/validation/test splits, classification & regression metrics (Accuracy, Precision, Recall, F1, ROC-AUC, MAE, MSE, R²), generalization, and data leakage prevention.
 
 ### Phase 3 — Deep Learning with PyTorch
-Transitioned to neural networks and deep learning workflows using PyTorch, including computer vision and NLP applications.
+Transitioned to neural networks and deep learning workflows using PyTorch, covering tensor operations, multi-layer perceptrons, and recurrent architectures.
 
-### Phase 4 — Advanced AI & Applications
-Applied and integrated advanced AI concepts into practical projects.
+### Phase 4 — Advanced AI & Capstone Project
+Developed and defended the capstone project: **Comparative Analysis and Optimization of Machine Learning and Deep Learning Models for Multi-Zone Power Consumption Forecasting (Tetouan City)**.
+- **End-to-End Pipeline:** Processed 52,416 high-resolution 10-minute records with zero data leakage (chronological 70/15/15 split, training-only `StandardScaler`, sliding-window lookback).
+- **Model Benchmarking:** Compared classical ML (Linear Regression, Random Forest, XGBoost) against deep learning baselines (MLP, GRU, LSTM).
+- **Optuna Optimization:** Conducted Bayesian hyperparameter tuning to optimize the joint multi-output **ResidualLSTM** model.
+- **Key Results:** Reduced 1-hour ahead RMSE by **37.1%** over the persistence baseline ($1,286.64\text{ kW}$, $R^2 = 0.928$) and achieved near-perfect 10-minute ultra-short-term tracking ($320.27\text{ kW}$, $R^2 = 0.995$).
+- **Deliverables:** Structured modular notebooks (`01` through `04`) and the final committee presentation deck (`Final Power_3.pptx`).
+
+---
 
 ## Tools & Technologies
 
-- **Programming & Data:** Python, NumPy, Pandas, Matplotlib
-- **Machine Learning & DL:** Scikit-learn, PyTorch
+- **Programming & Data:** Python, NumPy, Pandas, Matplotlib, Seaborn
+- **Machine Learning & DL:** Scikit-learn, PyTorch, Optuna, SciPy, Joblib
 - **Development & Version Control:** VS Code, Jupyter Notebook, Conda, Git, GitHub
 - **Research:** Google Scholar, IEEE Xplore, ACM Digital Library, arXiv
+
+---
 
 ## Learning Progression
 
 ```text
-Research Foundations → Python & Data Science → Data Preparation → Classical ML & Evaluation → Deep Learning → End-to-End AI Projects
-```
-
-## About Me
-
-Computer Science graduate completing cooperative training at the **SDAIA–KFUPM Joint Research Center for Artificial Intelligence (JRC-AI)**, focusing on AI research, machine learning, deep learning, and reproducible experimentation.
-
-## Acknowledgment
-
-Thank you to the JRC-AI team and supervisors for their guidance, support, and mentorship throughout this cooperative training program.
-
-<p align="center">
-  <b>Learning AI through research, experimentation, implementation, and evaluation.</b>
-</p>
+Research Foundations → Python & Data Science → Data Preparation → Classical ML & Evaluation → Deep Learning → Capstone Multi-Zone Forecasting Project
